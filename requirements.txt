@@ -1,0 +1,32 @@
+# --- Core orchestration ---
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-community>=0.3.0
+
+# --- LLM provider: free, local, no API key (default) ---
+# Requires the Ollama app installed separately: https://ollama.com/download
+langchain-ollama>=0.2.0
+
+# --- Optional LLM providers: only needed if you set ANTHROPIC_API_KEY or
+# OPENAI_API_KEY in .env to use a hosted model instead of local Ollama ---
+langchain-anthropic>=0.3.0
+langchain-openai>=0.2.0
+
+# --- Embeddings + vector store (RAG) -- always local/free ---
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+
+# --- Web research tools -- no API key needed ---
+duckduckgo-search>=6.0.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# --- Misc ---
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+
+# --- Testing ---
+pytest>=8.0.0

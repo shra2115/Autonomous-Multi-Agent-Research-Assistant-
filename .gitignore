@@ -1,0 +1,20 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Data / generated artifacts
+data/chroma_db/
+reports/*.md
+!reports/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
